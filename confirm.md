@@ -8,7 +8,7 @@ Send a message to ask for a confirmation with two reactions: ✅ to confirm and 
 ## Arguments
 - `channel` *([TextBasedChannel](https://discord.js.org/#/docs/main/stable/class/TextBasedChannel))*: the channel where the message is posted.
 - `caption` *(string)*: the content of the message.
-- `userFilter` *((user) => boolean)*: a predicate to determine if a user is allow to react.
+- `userFilter` *(([User](https://discord.js.org/#/docs/main/stable/class/User)) => boolean)*: a predicate to determine if a user is allow to react.
 - `options`: see [ReactorOptions](https://github.com/baanloh/d-reactor/wiki/ReactorOptions) 
 
 ## Example
