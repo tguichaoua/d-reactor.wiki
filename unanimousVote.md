@@ -10,7 +10,7 @@ Send a message with the caption and display elements in the list. The reactor is
 - `caption` *(string)*: the content of the message.
 - `users` *([User](https://discord.js.org/#/docs/main/stable/class/User)[])*: a list of user that can vote.
 - `list` *(T[])*: the list of element to select.
-- `options`: *([ListOptions]())*
+- `options`: *([ListOptions](https://github.com/baanloh/d-reactor/wiki/ListOptions))*
 
 ## Example
 
