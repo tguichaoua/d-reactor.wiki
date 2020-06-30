@@ -3,7 +3,7 @@ Send a message with the caption and display elements in the list. The reactor is
 
 ## Resolved value
 - `fulfilled`: the selected element.
-- `cancelled`: a [`VoteResult`]() that represent the current state of vote when it was cancelled.
+- `cancelled`: a [`VoteResult`](https://github.com/baanloh/d-reactor/wiki/VoteResult) that represent the current state of vote when it was cancelled.
 
 ## Arguments
 - `channel` *([TextBasedChannel](https://discord.js.org/#/docs/main/stable/class/TextBasedChannel))*: the channel where the message is posted.
