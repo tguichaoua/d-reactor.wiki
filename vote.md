@@ -11,7 +11,7 @@ Send a message with the caption and display elements in the list.
 - `list` *(T[])*: the list of element to select.
 - `duration` *(number)*: the duration of the vote in milliseconds.
 - `userFilter` *(([User](https://discord.js.org/#/docs/main/stable/class/User)) => boolean)*: a predicate to determine if a user is allow to react.
-- `options`: *([VoteOptions]())*
+- `options`: *([VoteOptions](https://github.com/baanloh/d-reactor/wiki/VoteOptions))*
 
 ## Example
 
