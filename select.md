@@ -11,9 +11,7 @@ Send a message with the caption and display the list. Ask for a user to select i
 - `user` *([User](https://discord.js.org/#/docs/main/stable/class/User))*: the user who can select.
 - `list` *(T[])*: the list of element to select.
 - `count` *(number)*: the number of element that the user must select.
-- `options`:
-  - see [ReactorOptions](https://github.com/baanloh/d-reactor/wiki/ReactorOptions) 
-  - see [ListOptions](https://github.com/baanloh/d-reactor/wiki/ReactorOptions)
+- `options`: a superset of [`ListOptions`](https://github.com/baanloh/d-reactor/wiki/ListOptions) with the following properties:
   - `minimum` *(number)*: define the minimum number of element that can be selected. Must be lower that `count`. If definied, add a ✅ button to submit the selection if the minimum quota is respected.
 
 ## Example
