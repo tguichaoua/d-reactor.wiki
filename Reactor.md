@@ -22,7 +22,7 @@ When the reactor is resolved it return a `ResolvedReactor` with the following pr
 - `status` *(`string`)*: the status of reactor with on of the following values:
   - `fulfilled`: the reactor is fulfilled.
   - `cancelled`: the reactor has been cancelled by the `Reactor#cancel` function.
-  - `timeout`: the time set by [`ReactorOptions#duration`]() is up.
+  - `timeout`: the time set by [`ReactorOptions#duration`](https://github.com/baanloh/d-reactor/wiki/ReactorOptions) is up.
 - `value` *(`R | C`)*: the value returned by the function. The type depends on the `status`:
   - `R`: if `status` is `fulfilled`.
   - `C`: if `status` is `cancelled` or `timeout`.
