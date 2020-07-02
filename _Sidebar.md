@@ -6,6 +6,7 @@
   - [ListOptions](https://github.com/baanloh/d-reactor/wiki/ListOptions)
   - [VoteOptions](https://github.com/baanloh/d-reactor/wiki/VoteOptions)
 - Functions
+  - [buttons](https://github.com/baanloh/d-reactor/wiki/buttons)
   - [confirm](https://github.com/baanloh/d-reactor/wiki/confirm)
   - [select](https://github.com/baanloh/d-reactor/wiki/select)
   - [vote](https://github.com/baanloh/d-reactor/wiki/vote)
