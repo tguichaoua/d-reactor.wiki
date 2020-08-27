@@ -6,8 +6,7 @@ Send a message to ask for a confirmation with two reactions: ✅ to confirm and 
 - `cancelled`: `false`
 
 ## Arguments
-- `channel` *([TextBasedChannel](https://discord.js.org/#/docs/main/stable/class/TextBasedChannel))*: the channel where the message is posted.
-- `caption` *(string)*: the content of the message.
+- `message` *([Message](https://discord.js.org/#/docs/main/stable/class/Message) | Promise<[Message](https://discord.js.org/#/docs/main/stable/class/Message)>)*: the message that will receive the reactions.
 - `userFilter` *(([User](https://discord.js.org/#/docs/main/stable/class/User)) => boolean)*: a predicate to determine if a user is allow to react.
 - `options`: *([ReactorOptions](https://github.com/baanloh/d-reactor/wiki/ReactorOptions))*
 
@@ -31,8 +30,7 @@ client.on("message", async message => {
 
 async function askConfirmation(message: Message): Promise<boolean> {
    return await confirm(
-      message.channel,
-      "Are you sure ?",
+      message.channel.send("Are you sure ?"),
       u => u === message.author,
    ).value;
 }
